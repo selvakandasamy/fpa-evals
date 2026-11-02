@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# private data and private runs: never committed
+data/raw/
+out/real/
+
+# scratch
+out/*/runs/smoke/
+out/*/*.log
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

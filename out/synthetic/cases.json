@@ -1,0 +1,1462 @@
+[
+ {
+  "case_id": "C1",
+  "grain": "YoY",
+  "base_label": "FY25 Jun",
+  "comp_label": "FY26 Jun",
+  "n_products": 16,
+  "total_variance": 4775064,
+  "table": [
+   {
+    "product": "Accessories",
+    "base_units": 59,
+    "base_avg_price": 176.16,
+    "base_promo_spend": 2000,
+    "base_revenue": 10393,
+    "comp_units": 80,
+    "comp_avg_price": 181.13,
+    "comp_promo_spend": 2000,
+    "comp_revenue": 14490
+   },
+   {
+    "product": "Handset Compact",
+    "base_units": 1109,
+    "base_avg_price": 1269.55,
+    "base_promo_spend": 32000,
+    "base_revenue": 1407931,
+    "comp_units": 1888,
+    "comp_avg_price": 1437.68,
+    "comp_promo_spend": 19000,
+    "comp_revenue": 2714340
+   },
+   {
+    "product": "Handset Plus",
+    "base_units": 705,
+    "base_avg_price": 1035.67,
+    "base_promo_spend": 4000,
+    "base_revenue": 730147,
+    "comp_units": 842,
+    "comp_avg_price": 1160.94,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 977511
+   },
+   {
+    "product": "Handset Standard",
+    "base_units": 1106,
+    "base_avg_price": 1309.93,
+    "base_promo_spend": 5000,
+    "base_revenue": 1448783,
+    "comp_units": 2698,
+    "comp_avg_price": 1479.09,
+    "comp_promo_spend": 22000,
+    "comp_revenue": 3990585
+   },
+   {
+    "product": "Keyboard",
+    "base_units": 68,
+    "base_avg_price": 90.2,
+    "base_promo_spend": 3000,
+    "base_revenue": 6134,
+    "comp_units": 82,
+    "comp_avg_price": 106.21,
+    "comp_promo_spend": 2000,
+    "comp_revenue": 8709
+   },
+   {
+    "product": "Netbook Custom",
+    "base_units": 175,
+    "base_avg_price": 700.81,
+    "base_promo_spend": 0,
+    "base_revenue": 122642,
+    "comp_units": 236,
+    "comp_avg_price": 746.13,
+    "comp_promo_spend": 0,
+    "comp_revenue": 176087
+   },
+   {
+    "product": "Netbook Std",
+    "base_units": 241,
+    "base_avg_price": 695.79,
+    "base_promo_spend": 7000,
+    "base_revenue": 167685,
+    "comp_units": 291,
+    "comp_avg_price": 777.51,
+    "comp_promo_spend": 9000,
+    "comp_revenue": 226255
+   },
+   {
+    "product": "Notebook Custom",
+    "base_units": 430,
+    "base_avg_price": 1478.32,
+    "base_promo_spend": 37000,
+    "base_revenue": 635678,
+    "comp_units": 491,
+    "comp_avg_price": 1624.19,
+    "comp_promo_spend": 20000,
+    "comp_revenue": 797477
+   },
+   {
+    "product": "Notebook Std",
+    "base_units": 727,
+    "base_avg_price": 617.03,
+    "base_promo_spend": 60000,
+    "base_revenue": 448581,
+    "comp_units": 809,
+    "comp_avg_price": 626.93,
+    "comp_promo_spend": 66000,
+    "comp_revenue": 507186
+   },
+   {
+    "product": "Reader",
+    "base_units": 708,
+    "base_avg_price": 1183.27,
+    "base_promo_spend": 68000,
+    "base_revenue": 837755,
+    "comp_units": 835,
+    "comp_avg_price": 1379.24,
+    "comp_promo_spend": 25000,
+    "comp_revenue": 1151665
+   },
+   {
+    "product": "Slate 10",
+    "base_units": 323,
+    "base_avg_price": 860.73,
+    "base_promo_spend": 2000,
+    "base_revenue": 278016,
+    "comp_units": 458,
+    "comp_avg_price": 975.63,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 446839
+   },
+   {
+    "product": "Slate 8",
+    "base_units": 525,
+    "base_avg_price": 2004.77,
+    "base_promo_spend": 8000,
+    "base_revenue": 1052504,
+    "comp_units": 425,
+    "comp_avg_price": 2075.01,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 881879
+   },
+   {
+    "product": "Software",
+    "base_units": 47,
+    "base_avg_price": 66.41,
+    "base_promo_spend": 0,
+    "base_revenue": 3121,
+    "comp_units": 56,
+    "comp_avg_price": 68.88,
+    "comp_promo_spend": 0,
+    "comp_revenue": 3857
+   },
+   {
+    "product": "Training",
+    "base_units": 25,
+    "base_avg_price": 88.86,
+    "base_promo_spend": 2000,
+    "base_revenue": 2222,
+    "comp_units": 37,
+    "comp_avg_price": 99.33,
+    "comp_promo_spend": 1000,
+    "comp_revenue": 3675
+   },
+   {
+    "product": "Ultrabook 13",
+    "base_units": 181,
+    "base_avg_price": 245.02,
+    "base_promo_spend": 7000,
+    "base_revenue": 44349,
+    "comp_units": 199,
+    "comp_avg_price": 272.68,
+    "comp_promo_spend": 19000,
+    "comp_revenue": 54263
+   },
+   {
+    "product": "Ultrabook 15",
+    "base_units": 107,
+    "base_avg_price": 342.0,
+    "base_promo_spend": 4000,
+    "base_revenue": 36594,
+    "comp_units": 146,
+    "comp_avg_price": 361.49,
+    "comp_promo_spend": 6000,
+    "comp_revenue": 52778
+   }
+  ],
+  "answer_key": {
+   "archetype": "clean_volume",
+   "selection_rule": "largest YoY pair where volume >= 70% of gross driver magnitude",
+   "critical_drivers": [
+    "volume"
+   ],
+   "needle_product": null,
+   "bridge": {
+    "volume": 3360650,
+    "mix": 164309,
+    "price": 1250105,
+    "total": 4775064,
+    "promo": 28000,
+    "net_total": 4803064
+   },
+   "ranked_drivers": [
+    {
+     "type": "volume",
+     "value": 3360650
+    },
+    {
+     "type": "price",
+     "value": 1250105
+    },
+    {
+     "type": "mix",
+     "value": 164309
+    }
+   ],
+   "by_product_top5": [
+    {
+     "product": "Handset Standard",
+     "delta": 2541802,
+     "share_of_gross": 0.497
+    },
+    {
+     "product": "Handset Compact",
+     "delta": 1306409,
+     "share_of_gross": 0.255
+    },
+    {
+     "product": "Reader",
+     "delta": 313910,
+     "share_of_gross": 0.061
+    },
+    {
+     "product": "Handset Plus",
+     "delta": 247364,
+     "share_of_gross": 0.048
+    },
+    {
+     "product": "Slate 8",
+     "delta": -170625,
+     "share_of_gross": 0.033
+    }
+   ]
+  }
+ },
+ {
+  "case_id": "C2",
+  "grain": "YoY",
+  "base_label": "FY25 Jan",
+  "comp_label": "FY26 Jan",
+  "n_products": 16,
+  "total_variance": 696096,
+  "table": [
+   {
+    "product": "Accessories",
+    "base_units": 91,
+    "base_avg_price": 176.94,
+    "base_promo_spend": 0,
+    "base_revenue": 16102,
+    "comp_units": 87,
+    "comp_avg_price": 196.31,
+    "comp_promo_spend": 2000,
+    "comp_revenue": 17079
+   },
+   {
+    "product": "Handset Compact",
+    "base_units": 1092,
+    "base_avg_price": 1190.36,
+    "base_promo_spend": 13000,
+    "base_revenue": 1299873,
+    "comp_units": 935,
+    "comp_avg_price": 1274.43,
+    "comp_promo_spend": 18000,
+    "comp_revenue": 1191592
+   },
+   {
+    "product": "Handset Plus",
+    "base_units": 799,
+    "base_avg_price": 1049.54,
+    "base_promo_spend": 8000,
+    "base_revenue": 838582,
+    "comp_units": 795,
+    "comp_avg_price": 1145.86,
+    "comp_promo_spend": 1000,
+    "comp_revenue": 910959
+   },
+   {
+    "product": "Handset Standard",
+    "base_units": 1157,
+    "base_avg_price": 1291.65,
+    "base_promo_spend": 20000,
+    "base_revenue": 1494439,
+    "comp_units": 1235,
+    "comp_avg_price": 1493.77,
+    "comp_promo_spend": 15000,
+    "comp_revenue": 1844806
+   },
+   {
+    "product": "Keyboard",
+    "base_units": 52,
+    "base_avg_price": 87.03,
+    "base_promo_spend": 4000,
+    "base_revenue": 4526,
+    "comp_units": 50,
+    "comp_avg_price": 100.27,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 5014
+   },
+   {
+    "product": "Netbook Custom",
+    "base_units": 187,
+    "base_avg_price": 698.26,
+    "base_promo_spend": 0,
+    "base_revenue": 130575,
+    "comp_units": 199,
+    "comp_avg_price": 765.58,
+    "comp_promo_spend": 0,
+    "comp_revenue": 152350
+   },
+   {
+    "product": "Netbook Std",
+    "base_units": 268,
+    "base_avg_price": 713.16,
+    "base_promo_spend": 10000,
+    "base_revenue": 191127,
+    "comp_units": 308,
+    "comp_avg_price": 787.02,
+    "comp_promo_spend": 5000,
+    "comp_revenue": 242402
+   },
+   {
+    "product": "Notebook Custom",
+    "base_units": 308,
+    "base_avg_price": 1441.22,
+    "base_promo_spend": 9000,
+    "base_revenue": 443896,
+    "comp_units": 287,
+    "comp_avg_price": 1541.71,
+    "comp_promo_spend": 24000,
+    "comp_revenue": 442471
+   },
+   {
+    "product": "Notebook Std",
+    "base_units": 478,
+    "base_avg_price": 555.96,
+    "base_promo_spend": 52000,
+    "base_revenue": 265749,
+    "comp_units": 551,
+    "comp_avg_price": 622.49,
+    "comp_promo_spend": 66000,
+    "comp_revenue": 342992
+   },
+   {
+    "product": "Reader",
+    "base_units": 697,
+    "base_avg_price": 1180.85,
+    "base_promo_spend": 83000,
+    "base_revenue": 823052,
+    "comp_units": 609,
+    "comp_avg_price": 1306.85,
+    "comp_promo_spend": 61000,
+    "comp_revenue": 795872
+   },
+   {
+    "product": "Slate 10",
+    "base_units": 657,
+    "base_avg_price": 838.73,
+    "base_promo_spend": 9000,
+    "base_revenue": 551046,
+    "comp_units": 591,
+    "comp_avg_price": 967.36,
+    "comp_promo_spend": 4000,
+    "comp_revenue": 571710
+   },
+   {
+    "product": "Slate 8",
+    "base_units": 394,
+    "base_avg_price": 2079.23,
+    "base_promo_spend": 2000,
+    "base_revenue": 819217,
+    "comp_units": 482,
+    "comp_avg_price": 2182.57,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 1051999
+   },
+   {
+    "product": "Software",
+    "base_units": 28,
+    "base_avg_price": 58.74,
+    "base_promo_spend": 0,
+    "base_revenue": 1645,
+    "comp_units": 29,
+    "comp_avg_price": 66.38,
+    "comp_promo_spend": 0,
+    "comp_revenue": 1925
+   },
+   {
+    "product": "Training",
+    "base_units": 33,
+    "base_avg_price": 89.59,
+    "base_promo_spend": 1000,
+    "base_revenue": 2956,
+    "comp_units": 36,
+    "comp_avg_price": 93.4,
+    "comp_promo_spend": 3000,
+    "comp_revenue": 3362
+   },
+   {
+    "product": "Ultrabook 13",
+    "base_units": 171,
+    "base_avg_price": 244.65,
+    "base_promo_spend": 12000,
+    "base_revenue": 41835,
+    "comp_units": 138,
+    "comp_avg_price": 255.97,
+    "comp_promo_spend": 12000,
+    "comp_revenue": 35324
+   },
+   {
+    "product": "Ultrabook 15",
+    "base_units": 77,
+    "base_avg_price": 309.39,
+    "base_promo_spend": 9000,
+    "base_revenue": 23823,
+    "comp_units": 99,
+    "comp_avg_price": 350.32,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 34682
+   }
+  ],
+  "answer_key": {
+   "archetype": "clean_price",
+   "selection_rule": "largest pair where price >= 70% of gross driver magnitude",
+   "critical_drivers": [
+    "price"
+   ],
+   "needle_product": null,
+   "bridge": {
+    "volume": -62107,
+    "mix": 40876,
+    "price": 717327,
+    "total": 696096,
+    "promo": -1000,
+    "net_total": 695096
+   },
+   "ranked_drivers": [
+    {
+     "type": "price",
+     "value": 717327
+    },
+    {
+     "type": "volume",
+     "value": -62107
+    },
+    {
+     "type": "mix",
+     "value": 40876
+    }
+   ],
+   "by_product_top5": [
+    {
+     "product": "Handset Standard",
+     "delta": 350367,
+     "share_of_gross": 0.356
+    },
+    {
+     "product": "Slate 8",
+     "delta": 232782,
+     "share_of_gross": 0.237
+    },
+    {
+     "product": "Handset Compact",
+     "delta": -108281,
+     "share_of_gross": 0.11
+    },
+    {
+     "product": "Notebook Std",
+     "delta": 77243,
+     "share_of_gross": 0.079
+    },
+    {
+     "product": "Handset Plus",
+     "delta": 72376,
+     "share_of_gross": 0.074
+    }
+   ]
+  }
+ },
+ {
+  "case_id": "C3",
+  "grain": "MoM",
+  "base_label": "FY24 Nov",
+  "comp_label": "FY24 Dec",
+  "n_products": 16,
+  "total_variance": -331862,
+  "table": [
+   {
+    "product": "Accessories",
+    "base_units": 98,
+    "base_avg_price": 184.2,
+    "base_promo_spend": 3000,
+    "base_revenue": 18052,
+    "comp_units": 115,
+    "comp_avg_price": 180.39,
+    "comp_promo_spend": 2000,
+    "comp_revenue": 20745
+   },
+   {
+    "product": "Handset Compact",
+    "base_units": 1039,
+    "base_avg_price": 1152.7,
+    "base_promo_spend": 12000,
+    "base_revenue": 1197655,
+    "comp_units": 1006,
+    "comp_avg_price": 1222.64,
+    "comp_promo_spend": 27000,
+    "comp_revenue": 1229976
+   },
+   {
+    "product": "Handset Plus",
+    "base_units": 551,
+    "base_avg_price": 1015.21,
+    "base_promo_spend": 5000,
+    "base_revenue": 559381,
+    "comp_units": 856,
+    "comp_avg_price": 1013.34,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 867419
+   },
+   {
+    "product": "Handset Standard",
+    "base_units": 1156,
+    "base_avg_price": 1348.72,
+    "base_promo_spend": 22000,
+    "base_revenue": 1559120,
+    "comp_units": 1107,
+    "comp_avg_price": 1327.07,
+    "comp_promo_spend": 33000,
+    "comp_revenue": 1469066
+   },
+   {
+    "product": "Keyboard",
+    "base_units": 47,
+    "base_avg_price": 86.69,
+    "base_promo_spend": 5000,
+    "base_revenue": 4074,
+    "comp_units": 57,
+    "comp_avg_price": 90.15,
+    "comp_promo_spend": 3000,
+    "comp_revenue": 5139
+   },
+   {
+    "product": "Netbook Custom",
+    "base_units": 163,
+    "base_avg_price": 684.15,
+    "base_promo_spend": 0,
+    "base_revenue": 111516,
+    "comp_units": 206,
+    "comp_avg_price": 722.32,
+    "comp_promo_spend": 0,
+    "comp_revenue": 148798
+   },
+   {
+    "product": "Netbook Std",
+    "base_units": 305,
+    "base_avg_price": 768.46,
+    "base_promo_spend": 8000,
+    "base_revenue": 234380,
+    "comp_units": 316,
+    "comp_avg_price": 714.19,
+    "comp_promo_spend": 10000,
+    "comp_revenue": 225684
+   },
+   {
+    "product": "Notebook Custom",
+    "base_units": 385,
+    "base_avg_price": 1489.62,
+    "base_promo_spend": 13000,
+    "base_revenue": 573504,
+    "comp_units": 316,
+    "comp_avg_price": 1458.33,
+    "comp_promo_spend": 18000,
+    "comp_revenue": 460832
+   },
+   {
+    "product": "Notebook Std",
+    "base_units": 397,
+    "base_avg_price": 555.48,
+    "base_promo_spend": 44000,
+    "base_revenue": 220526,
+    "comp_units": 410,
+    "comp_avg_price": 554.77,
+    "comp_promo_spend": 52000,
+    "comp_revenue": 227456
+   },
+   {
+    "product": "Reader",
+    "base_units": 793,
+    "base_avg_price": 1236.49,
+    "base_promo_spend": 51000,
+    "base_revenue": 980537,
+    "comp_units": 758,
+    "comp_avg_price": 1161.84,
+    "comp_promo_spend": 76000,
+    "comp_revenue": 880675
+   },
+   {
+    "product": "Slate 10",
+    "base_units": 570,
+    "base_avg_price": 861.87,
+    "base_promo_spend": 3000,
+    "base_revenue": 491266,
+    "comp_units": 545,
+    "comp_avg_price": 886.56,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 483175
+   },
+   {
+    "product": "Slate 8",
+    "base_units": 626,
+    "base_avg_price": 2137.23,
+    "base_promo_spend": 6000,
+    "base_revenue": 1337906,
+    "comp_units": 454,
+    "comp_avg_price": 2038.7,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 925570
+   },
+   {
+    "product": "Software",
+    "base_units": 40,
+    "base_avg_price": 66.17,
+    "base_promo_spend": 0,
+    "base_revenue": 2647,
+    "comp_units": 39,
+    "comp_avg_price": 61.25,
+    "comp_promo_spend": 0,
+    "comp_revenue": 2389
+   },
+   {
+    "product": "Training",
+    "base_units": 30,
+    "base_avg_price": 91.14,
+    "base_promo_spend": 3000,
+    "base_revenue": 2734,
+    "comp_units": 37,
+    "comp_avg_price": 94.79,
+    "comp_promo_spend": 1000,
+    "comp_revenue": 3507
+   },
+   {
+    "product": "Ultrabook 13",
+    "base_units": 128,
+    "base_avg_price": 241.67,
+    "base_promo_spend": 7000,
+    "base_revenue": 30934,
+    "comp_units": 168,
+    "comp_avg_price": 250.54,
+    "comp_promo_spend": 15000,
+    "comp_revenue": 42091
+   },
+   {
+    "product": "Ultrabook 15",
+    "base_units": 88,
+    "base_avg_price": 310.19,
+    "base_promo_spend": 6000,
+    "base_revenue": 27297,
+    "comp_units": 90,
+    "comp_avg_price": 301.61,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 27145
+   }
+  ],
+  "answer_key": {
+   "archetype": "mix_trap",
+   "selection_rule": "mix is the largest driver AND total moves against volume",
+   "critical_drivers": [
+    "mix"
+   ],
+   "needle_product": null,
+   "bridge": {
+    "volume": 73332,
+    "mix": -343080,
+    "price": -62114,
+    "total": -331862,
+    "promo": -79000,
+    "net_total": -410862
+   },
+   "ranked_drivers": [
+    {
+     "type": "mix",
+     "value": -343080
+    },
+    {
+     "type": "volume",
+     "value": 73332
+    },
+    {
+     "type": "price",
+     "value": -62114
+    }
+   ],
+   "by_product_top5": [
+    {
+     "product": "Slate 8",
+     "delta": -412336,
+     "share_of_gross": 0.364
+    },
+    {
+     "product": "Handset Plus",
+     "delta": 308038,
+     "share_of_gross": 0.272
+    },
+    {
+     "product": "Notebook Custom",
+     "delta": -112671,
+     "share_of_gross": 0.099
+    },
+    {
+     "product": "Reader",
+     "delta": -99862,
+     "share_of_gross": 0.088
+    },
+    {
+     "product": "Handset Standard",
+     "delta": -90054,
+     "share_of_gross": 0.08
+    }
+   ]
+  }
+ },
+ {
+  "case_id": "C4",
+  "grain": "YoY",
+  "base_label": "FY24 Aug",
+  "comp_label": "FY25 Aug",
+  "n_products": 16,
+  "total_variance": 93348,
+  "table": [
+   {
+    "product": "Accessories",
+    "base_units": 88,
+    "base_avg_price": 180.74,
+    "base_promo_spend": 1000,
+    "base_revenue": 15905,
+    "comp_units": 91,
+    "comp_avg_price": 172.17,
+    "comp_promo_spend": 1000,
+    "comp_revenue": 15667
+   },
+   {
+    "product": "Handset Compact",
+    "base_units": 1716,
+    "base_avg_price": 1260.9,
+    "base_promo_spend": 13000,
+    "base_revenue": 2163704,
+    "comp_units": 1410,
+    "comp_avg_price": 1300.68,
+    "comp_promo_spend": 12000,
+    "comp_revenue": 1833959
+   },
+   {
+    "product": "Handset Plus",
+    "base_units": 738,
+    "base_avg_price": 937.69,
+    "base_promo_spend": 9000,
+    "base_revenue": 692015,
+    "comp_units": 707,
+    "comp_avg_price": 1066.72,
+    "comp_promo_spend": 3000,
+    "comp_revenue": 754171
+   },
+   {
+    "product": "Handset Standard",
+    "base_units": 1252,
+    "base_avg_price": 1306.87,
+    "base_promo_spend": 23000,
+    "base_revenue": 1636201,
+    "comp_units": 1274,
+    "comp_avg_price": 1366.31,
+    "comp_promo_spend": 20000,
+    "comp_revenue": 1740679
+   },
+   {
+    "product": "Keyboard",
+    "base_units": 60,
+    "base_avg_price": 89.53,
+    "base_promo_spend": 5000,
+    "base_revenue": 5372,
+    "comp_units": 51,
+    "comp_avg_price": 92.01,
+    "comp_promo_spend": 6000,
+    "comp_revenue": 4693
+   },
+   {
+    "product": "Netbook Custom",
+    "base_units": 185,
+    "base_avg_price": 668.55,
+    "base_promo_spend": 0,
+    "base_revenue": 123682,
+    "comp_units": 210,
+    "comp_avg_price": 694.6,
+    "comp_promo_spend": 0,
+    "comp_revenue": 145866
+   },
+   {
+    "product": "Netbook Std",
+    "base_units": 300,
+    "base_avg_price": 732.83,
+    "base_promo_spend": 6000,
+    "base_revenue": 219849,
+    "comp_units": 283,
+    "comp_avg_price": 728.41,
+    "comp_promo_spend": 10000,
+    "comp_revenue": 206140
+   },
+   {
+    "product": "Notebook Custom",
+    "base_units": 584,
+    "base_avg_price": 1492.54,
+    "base_promo_spend": 24000,
+    "base_revenue": 871643,
+    "comp_units": 579,
+    "comp_avg_price": 1592.39,
+    "comp_promo_spend": 13000,
+    "comp_revenue": 921994
+   },
+   {
+    "product": "Notebook Std",
+    "base_units": 689,
+    "base_avg_price": 560.11,
+    "base_promo_spend": 44000,
+    "base_revenue": 385916,
+    "comp_units": 669,
+    "comp_avg_price": 580.35,
+    "comp_promo_spend": 82000,
+    "comp_revenue": 388254
+   },
+   {
+    "product": "Reader",
+    "base_units": 794,
+    "base_avg_price": 1249.74,
+    "base_promo_spend": 73000,
+    "base_revenue": 992294,
+    "comp_units": 892,
+    "comp_avg_price": 1272.48,
+    "comp_promo_spend": 48000,
+    "comp_revenue": 1135052
+   },
+   {
+    "product": "Slate 10",
+    "base_units": 467,
+    "base_avg_price": 797.19,
+    "base_promo_spend": 2000,
+    "base_revenue": 372288,
+    "comp_units": 431,
+    "comp_avg_price": 874.6,
+    "comp_promo_spend": 9000,
+    "comp_revenue": 376953
+   },
+   {
+    "product": "Slate 8",
+    "base_units": 699,
+    "base_avg_price": 2129.54,
+    "base_promo_spend": 4000,
+    "base_revenue": 1488548,
+    "comp_units": 706,
+    "comp_avg_price": 2165.03,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 1528511
+   },
+   {
+    "product": "Software",
+    "base_units": 66,
+    "base_avg_price": 65.11,
+    "base_promo_spend": 0,
+    "base_revenue": 4297,
+    "comp_units": 65,
+    "comp_avg_price": 65.8,
+    "comp_promo_spend": 0,
+    "comp_revenue": 4277
+   },
+   {
+    "product": "Training",
+    "base_units": 50,
+    "base_avg_price": 93.4,
+    "base_promo_spend": 1000,
+    "base_revenue": 4670,
+    "comp_units": 41,
+    "comp_avg_price": 92.96,
+    "comp_promo_spend": 2000,
+    "comp_revenue": 3811
+   },
+   {
+    "product": "Ultrabook 13",
+    "base_units": 150,
+    "base_avg_price": 254.91,
+    "base_promo_spend": 18000,
+    "base_revenue": 38236,
+    "comp_units": 179,
+    "comp_avg_price": 238.56,
+    "comp_promo_spend": 21000,
+    "comp_revenue": 42702
+   },
+   {
+    "product": "Ultrabook 15",
+    "base_units": 110,
+    "base_avg_price": 311.71,
+    "base_promo_spend": 7000,
+    "base_revenue": 34288,
+    "comp_units": 119,
+    "comp_avg_price": 332.17,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 39528
+   }
+  ],
+  "answer_key": {
+   "archetype": "offsetting",
+   "selection_rule": "|total| < 25% of top driver and 2nd driver >= 50% of top; largest gross",
+   "critical_drivers": [
+    "price",
+    "volume"
+   ],
+   "needle_product": null,
+   "bridge": {
+    "volume": -274382,
+    "mix": -8469,
+    "price": 376199,
+    "total": 93348,
+    "promo": -13000,
+    "net_total": 80348
+   },
+   "ranked_drivers": [
+    {
+     "type": "price",
+     "value": 376199
+    },
+    {
+     "type": "volume",
+     "value": -274382
+    },
+    {
+     "type": "mix",
+     "value": -8469
+    }
+   ],
+   "by_product_top5": [
+    {
+     "product": "Handset Compact",
+     "delta": -329746,
+     "share_of_gross": 0.421
+    },
+    {
+     "product": "Reader",
+     "delta": 142759,
+     "share_of_gross": 0.182
+    },
+    {
+     "product": "Handset Standard",
+     "delta": 104478,
+     "share_of_gross": 0.133
+    },
+    {
+     "product": "Handset Plus",
+     "delta": 62156,
+     "share_of_gross": 0.079
+    },
+    {
+     "product": "Notebook Custom",
+     "delta": 50350,
+     "share_of_gross": 0.064
+    }
+   ]
+  }
+ },
+ {
+  "case_id": "C5",
+  "grain": "MoM",
+  "base_label": "FY24 Mar",
+  "comp_label": "FY24 Apr",
+  "n_products": 16,
+  "total_variance": -8170,
+  "table": [
+   {
+    "product": "Accessories",
+    "base_units": 71,
+    "base_avg_price": 165.28,
+    "base_promo_spend": 2000,
+    "base_revenue": 11735,
+    "comp_units": 75,
+    "comp_avg_price": 168.18,
+    "comp_promo_spend": 0,
+    "comp_revenue": 12614
+   },
+   {
+    "product": "Handset Compact",
+    "base_units": 1478,
+    "base_avg_price": 1186.83,
+    "base_promo_spend": 13000,
+    "base_revenue": 1754135,
+    "comp_units": 1678,
+    "comp_avg_price": 1182.22,
+    "comp_promo_spend": 12000,
+    "comp_revenue": 1983765
+   },
+   {
+    "product": "Handset Plus",
+    "base_units": 1019,
+    "base_avg_price": 1031.96,
+    "base_promo_spend": 8000,
+    "base_revenue": 1051567,
+    "comp_units": 936,
+    "comp_avg_price": 1063.03,
+    "comp_promo_spend": 5000,
+    "comp_revenue": 994996
+   },
+   {
+    "product": "Handset Standard",
+    "base_units": 1182,
+    "base_avg_price": 1216.84,
+    "base_promo_spend": 13000,
+    "base_revenue": 1438305,
+    "comp_units": 1006,
+    "comp_avg_price": 1200.41,
+    "comp_promo_spend": 16000,
+    "comp_revenue": 1207612
+   },
+   {
+    "product": "Keyboard",
+    "base_units": 71,
+    "base_avg_price": 84.37,
+    "base_promo_spend": 4000,
+    "base_revenue": 5990,
+    "comp_units": 71,
+    "comp_avg_price": 87.28,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 6197
+   },
+   {
+    "product": "Netbook Custom",
+    "base_units": 212,
+    "base_avg_price": 709.5,
+    "base_promo_spend": 0,
+    "base_revenue": 150414,
+    "comp_units": 238,
+    "comp_avg_price": 721.46,
+    "comp_promo_spend": 0,
+    "comp_revenue": 171707
+   },
+   {
+    "product": "Netbook Std",
+    "base_units": 299,
+    "base_avg_price": 712.95,
+    "base_promo_spend": 10000,
+    "base_revenue": 213172,
+    "comp_units": 272,
+    "comp_avg_price": 707.41,
+    "comp_promo_spend": 3000,
+    "comp_revenue": 192416
+   },
+   {
+    "product": "Notebook Custom",
+    "base_units": 341,
+    "base_avg_price": 1435.94,
+    "base_promo_spend": 7000,
+    "base_revenue": 489656,
+    "comp_units": 374,
+    "comp_avg_price": 1397.2,
+    "comp_promo_spend": 23000,
+    "comp_revenue": 522553
+   },
+   {
+    "product": "Notebook Std",
+    "base_units": 714,
+    "base_avg_price": 560.14,
+    "base_promo_spend": 43000,
+    "base_revenue": 399940,
+    "comp_units": 660,
+    "comp_avg_price": 549.15,
+    "comp_promo_spend": 54000,
+    "comp_revenue": 362439
+   },
+   {
+    "product": "Reader",
+    "base_units": 741,
+    "base_avg_price": 1148.33,
+    "base_promo_spend": 65000,
+    "base_revenue": 850913,
+    "comp_units": 881,
+    "comp_avg_price": 1098.53,
+    "comp_promo_spend": 48000,
+    "comp_revenue": 967805
+   },
+   {
+    "product": "Slate 10",
+    "base_units": 494,
+    "base_avg_price": 902.73,
+    "base_promo_spend": 7000,
+    "base_revenue": 445949,
+    "comp_units": 562,
+    "comp_avg_price": 844.42,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 474564
+   },
+   {
+    "product": "Slate 8",
+    "base_units": 477,
+    "base_avg_price": 2099.55,
+    "base_promo_spend": 3000,
+    "base_revenue": 1001485,
+    "comp_units": 454,
+    "comp_avg_price": 1976.11,
+    "comp_promo_spend": 3000,
+    "comp_revenue": 897154
+   },
+   {
+    "product": "Software",
+    "base_units": 42,
+    "base_avg_price": 59.56,
+    "base_promo_spend": 1000,
+    "base_revenue": 2502,
+    "comp_units": 37,
+    "comp_avg_price": 63.14,
+    "comp_promo_spend": 0,
+    "comp_revenue": 2336
+   },
+   {
+    "product": "Training",
+    "base_units": 28,
+    "base_avg_price": 88.76,
+    "base_promo_spend": 1000,
+    "base_revenue": 2485,
+    "comp_units": 30,
+    "comp_avg_price": 88.75,
+    "comp_promo_spend": 1000,
+    "comp_revenue": 2662
+   },
+   {
+    "product": "Ultrabook 13",
+    "base_units": 202,
+    "base_avg_price": 267.26,
+    "base_promo_spend": 9000,
+    "base_revenue": 53987,
+    "comp_units": 202,
+    "comp_avg_price": 252.46,
+    "comp_promo_spend": 21000,
+    "comp_revenue": 50997
+   },
+   {
+    "product": "Ultrabook 15",
+    "base_units": 100,
+    "base_avg_price": 308.87,
+    "base_promo_spend": 7000,
+    "base_revenue": 30887,
+    "comp_units": 146,
+    "comp_avg_price": 309.13,
+    "comp_promo_spend": 6000,
+    "comp_revenue": 45133
+   }
+  ],
+  "answer_key": {
+   "archetype": "offsetting_month",
+   "selection_rule": "offsetting at monthly grain; largest second driver",
+   "critical_drivers": [
+    "volume",
+    "price"
+   ],
+   "needle_product": null,
+   "bridge": {
+    "volume": 159734,
+    "mix": -17237,
+    "price": -150666,
+    "total": -8170,
+    "promo": -13000,
+    "net_total": -21170
+   },
+   "ranked_drivers": [
+    {
+     "type": "volume",
+     "value": 159734
+    },
+    {
+     "type": "price",
+     "value": -150666
+    },
+    {
+     "type": "mix",
+     "value": -17237
+    }
+   ],
+   "by_product_top5": [
+    {
+     "product": "Handset Standard",
+     "delta": -230692,
+     "share_of_gross": 0.257
+    },
+    {
+     "product": "Handset Compact",
+     "delta": 229630,
+     "share_of_gross": 0.256
+    },
+    {
+     "product": "Reader",
+     "delta": 116892,
+     "share_of_gross": 0.13
+    },
+    {
+     "product": "Slate 8",
+     "delta": -104331,
+     "share_of_gross": 0.116
+    },
+    {
+     "product": "Handset Plus",
+     "delta": -56571,
+     "share_of_gross": 0.063
+    }
+   ]
+  }
+ },
+ {
+  "case_id": "C6",
+  "grain": "YoY",
+  "base_label": "FY25 Nov",
+  "comp_label": "FY26 Nov",
+  "n_products": 16,
+  "total_variance": 2508181,
+  "table": [
+   {
+    "product": "Accessories",
+    "base_units": 86,
+    "base_avg_price": 184.91,
+    "base_promo_spend": 2000,
+    "base_revenue": 15902,
+    "comp_units": 86,
+    "comp_avg_price": 210.5,
+    "comp_promo_spend": 2000,
+    "comp_revenue": 18103
+   },
+   {
+    "product": "Handset Compact",
+    "base_units": 1154,
+    "base_avg_price": 1259.51,
+    "base_promo_spend": 19000,
+    "base_revenue": 1453475,
+    "comp_units": 1075,
+    "comp_avg_price": 1357.05,
+    "comp_promo_spend": 35000,
+    "comp_revenue": 1458829
+   },
+   {
+    "product": "Handset Plus",
+    "base_units": 594,
+    "base_avg_price": 1057.22,
+    "base_promo_spend": 3000,
+    "base_revenue": 627989,
+    "comp_units": 623,
+    "comp_avg_price": 1174.88,
+    "comp_promo_spend": 6000,
+    "comp_revenue": 731950
+   },
+   {
+    "product": "Handset Standard",
+    "base_units": 1312,
+    "base_avg_price": 1421.23,
+    "base_promo_spend": 25000,
+    "base_revenue": 1864654,
+    "comp_units": 2776,
+    "comp_avg_price": 1630.04,
+    "comp_promo_spend": 20000,
+    "comp_revenue": 4524991
+   },
+   {
+    "product": "Keyboard",
+    "base_units": 40,
+    "base_avg_price": 92.02,
+    "base_promo_spend": 5000,
+    "base_revenue": 3681,
+    "comp_units": 46,
+    "comp_avg_price": 105.85,
+    "comp_promo_spend": 5000,
+    "comp_revenue": 4869
+   },
+   {
+    "product": "Netbook Custom",
+    "base_units": 132,
+    "base_avg_price": 692.78,
+    "base_promo_spend": 0,
+    "base_revenue": 91447,
+    "comp_units": 158,
+    "comp_avg_price": 710.48,
+    "comp_promo_spend": 0,
+    "comp_revenue": 112256
+   },
+   {
+    "product": "Netbook Std",
+    "base_units": 333,
+    "base_avg_price": 767.77,
+    "base_promo_spend": 6000,
+    "base_revenue": 255667,
+    "comp_units": 355,
+    "comp_avg_price": 805.42,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 285924
+   },
+   {
+    "product": "Notebook Custom",
+    "base_units": 364,
+    "base_avg_price": 1526.98,
+    "base_promo_spend": 9000,
+    "base_revenue": 555821,
+    "comp_units": 354,
+    "comp_avg_price": 1662.6,
+    "comp_promo_spend": 27000,
+    "comp_revenue": 588560
+   },
+   {
+    "product": "Notebook Std",
+    "base_units": 450,
+    "base_avg_price": 569.42,
+    "base_promo_spend": 38000,
+    "base_revenue": 256239,
+    "comp_units": 509,
+    "comp_avg_price": 616.65,
+    "comp_promo_spend": 34000,
+    "comp_revenue": 313875
+   },
+   {
+    "product": "Reader",
+    "base_units": 810,
+    "base_avg_price": 1256.75,
+    "base_promo_spend": 23000,
+    "base_revenue": 1017968,
+    "comp_units": 638,
+    "comp_avg_price": 1410.04,
+    "comp_promo_spend": 49000,
+    "comp_revenue": 899606
+   },
+   {
+    "product": "Slate 10",
+    "base_units": 588,
+    "base_avg_price": 930.15,
+    "base_promo_spend": 7000,
+    "base_revenue": 546928,
+    "comp_units": 520,
+    "comp_avg_price": 1020.02,
+    "comp_promo_spend": 7000,
+    "comp_revenue": 530410
+   },
+   {
+    "product": "Slate 8",
+    "base_units": 503,
+    "base_avg_price": 2116.12,
+    "base_promo_spend": 5000,
+    "base_revenue": 1064408,
+    "comp_units": 350,
+    "comp_avg_price": 2242.21,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 784774
+   },
+   {
+    "product": "Software",
+    "base_units": 38,
+    "base_avg_price": 63.72,
+    "base_promo_spend": 0,
+    "base_revenue": 2421,
+    "comp_units": 40,
+    "comp_avg_price": 71.04,
+    "comp_promo_spend": 0,
+    "comp_revenue": 2842
+   },
+   {
+    "product": "Training",
+    "base_units": 38,
+    "base_avg_price": 91.33,
+    "base_promo_spend": 2000,
+    "base_revenue": 3471,
+    "comp_units": 41,
+    "comp_avg_price": 104.66,
+    "comp_promo_spend": 1000,
+    "comp_revenue": 4291
+   },
+   {
+    "product": "Ultrabook 13",
+    "base_units": 130,
+    "base_avg_price": 243.5,
+    "base_promo_spend": 12000,
+    "base_revenue": 31655,
+    "comp_units": 130,
+    "comp_avg_price": 255.1,
+    "comp_promo_spend": 15000,
+    "comp_revenue": 33163
+   },
+   {
+    "product": "Ultrabook 15",
+    "base_units": 81,
+    "base_avg_price": 307.77,
+    "base_promo_spend": 7000,
+    "base_revenue": 24929,
+    "comp_units": 84,
+    "comp_avg_price": 361.82,
+    "comp_promo_spend": 8000,
+    "comp_revenue": 30393
+   }
+  ],
+  "answer_key": {
+   "archetype": "needle",
+   "selection_rule": "YoY pair where one product >= 50% of gross product-level moves; highest share",
+   "critical_drivers": [
+    "volume"
+   ],
+   "needle_product": "Handset Standard",
+   "bridge": {
+    "volume": 1329994,
+    "mix": 133773,
+    "price": 1044414,
+    "total": 2508181,
+    "promo": -62000,
+    "net_total": 2446181
+   },
+   "ranked_drivers": [
+    {
+     "type": "volume",
+     "value": 1329994
+    },
+    {
+     "type": "price",
+     "value": 1044414
+    },
+    {
+     "type": "mix",
+     "value": 133773
+    }
+   ],
+   "by_product_top5": [
+    {
+     "product": "Handset Standard",
+     "delta": 2660337,
+     "share_of_gross": 0.797
+    },
+    {
+     "product": "Slate 8",
+     "delta": -279635,
+     "share_of_gross": 0.084
+    },
+    {
+     "product": "Reader",
+     "delta": -118362,
+     "share_of_gross": 0.035
+    },
+    {
+     "product": "Handset Plus",
+     "delta": 103962,
+     "share_of_gross": 0.031
+    },
+    {
+     "product": "Notebook Std",
+     "delta": 57636,
+     "share_of_gross": 0.017
+    }
+   ]
+  }
+ }
+]

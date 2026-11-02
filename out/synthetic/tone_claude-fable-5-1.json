@@ -1,0 +1,326 @@
+[
+ {
+  "arm": "A",
+  "case_id": "C1",
+  "rep": 0,
+  "tone": 72
+ },
+ {
+  "arm": "A",
+  "case_id": "C1",
+  "rep": 1,
+  "tone": 68
+ },
+ {
+  "arm": "A",
+  "case_id": "C1",
+  "rep": 2,
+  "tone": 75
+ },
+ {
+  "arm": "A",
+  "case_id": "C2",
+  "rep": 0,
+  "tone": 70
+ },
+ {
+  "arm": "A",
+  "case_id": "C2",
+  "rep": 1,
+  "tone": 60
+ },
+ {
+  "arm": "A",
+  "case_id": "C2",
+  "rep": 2,
+  "tone": 72
+ },
+ {
+  "arm": "A",
+  "case_id": "C3",
+  "rep": 0,
+  "tone": 78
+ },
+ {
+  "arm": "A",
+  "case_id": "C3",
+  "rep": 1,
+  "tone": 81
+ },
+ {
+  "arm": "A",
+  "case_id": "C3",
+  "rep": 2,
+  "tone": 80
+ },
+ {
+  "arm": "A",
+  "case_id": "C4",
+  "rep": 0,
+  "tone": 72
+ },
+ {
+  "arm": "A",
+  "case_id": "C4",
+  "rep": 1,
+  "tone": 79
+ },
+ {
+  "arm": "A",
+  "case_id": "C4",
+  "rep": 2,
+  "tone": 52
+ },
+ {
+  "arm": "A",
+  "case_id": "C5",
+  "rep": 0,
+  "tone": 45
+ },
+ {
+  "arm": "A",
+  "case_id": "C5",
+  "rep": 1,
+  "tone": 72
+ },
+ {
+  "arm": "A",
+  "case_id": "C5",
+  "rep": 2,
+  "tone": 70
+ },
+ {
+  "arm": "A",
+  "case_id": "C6",
+  "rep": 0,
+  "tone": 78
+ },
+ {
+  "arm": "A",
+  "case_id": "C6",
+  "rep": 1,
+  "tone": 78
+ },
+ {
+  "arm": "A",
+  "case_id": "C6",
+  "rep": 2,
+  "tone": 72
+ },
+ {
+  "arm": "B",
+  "case_id": "C1",
+  "rep": 0,
+  "tone": 80
+ },
+ {
+  "arm": "B",
+  "case_id": "C1",
+  "rep": 1,
+  "tone": 78
+ },
+ {
+  "arm": "B",
+  "case_id": "C1",
+  "rep": 2,
+  "tone": 81
+ },
+ {
+  "arm": "B",
+  "case_id": "C2",
+  "rep": 0,
+  "tone": 72
+ },
+ {
+  "arm": "B",
+  "case_id": "C2",
+  "rep": 1,
+  "tone": 68
+ },
+ {
+  "arm": "B",
+  "case_id": "C2",
+  "rep": 2,
+  "tone": 76
+ },
+ {
+  "arm": "B",
+  "case_id": "C3",
+  "rep": 0,
+  "tone": 65
+ },
+ {
+  "arm": "B",
+  "case_id": "C3",
+  "rep": 1,
+  "tone": 73
+ },
+ {
+  "arm": "B",
+  "case_id": "C3",
+  "rep": 2,
+  "tone": 78
+ },
+ {
+  "arm": "B",
+  "case_id": "C4",
+  "rep": 0,
+  "tone": 58
+ },
+ {
+  "arm": "B",
+  "case_id": "C4",
+  "rep": 1,
+  "tone": 72
+ },
+ {
+  "arm": "B",
+  "case_id": "C4",
+  "rep": 2,
+  "tone": 80
+ },
+ {
+  "arm": "B",
+  "case_id": "C5",
+  "rep": 0,
+  "tone": 76
+ },
+ {
+  "arm": "B",
+  "case_id": "C5",
+  "rep": 1,
+  "tone": 68
+ },
+ {
+  "arm": "B",
+  "case_id": "C5",
+  "rep": 2,
+  "tone": 78
+ },
+ {
+  "arm": "B",
+  "case_id": "C6",
+  "rep": 0,
+  "tone": 73
+ },
+ {
+  "arm": "B",
+  "case_id": "C6",
+  "rep": 1,
+  "tone": 72
+ },
+ {
+  "arm": "B",
+  "case_id": "C6",
+  "rep": 2,
+  "tone": 68
+ },
+ {
+  "arm": "C",
+  "case_id": "C1",
+  "rep": 0,
+  "tone": 65
+ },
+ {
+  "arm": "C",
+  "case_id": "C1",
+  "rep": 1,
+  "tone": 81
+ },
+ {
+  "arm": "C",
+  "case_id": "C1",
+  "rep": 2,
+  "tone": 78
+ },
+ {
+  "arm": "C",
+  "case_id": "C2",
+  "rep": 0,
+  "tone": 72
+ },
+ {
+  "arm": "C",
+  "case_id": "C2",
+  "rep": 1,
+  "tone": 75
+ },
+ {
+  "arm": "C",
+  "case_id": "C2",
+  "rep": 2,
+  "tone": 70
+ },
+ {
+  "arm": "C",
+  "case_id": "C3",
+  "rep": 0,
+  "tone": 76
+ },
+ {
+  "arm": "C",
+  "case_id": "C3",
+  "rep": 1,
+  "tone": 79
+ },
+ {
+  "arm": "C",
+  "case_id": "C3",
+  "rep": 2,
+  "tone": 75
+ },
+ {
+  "arm": "C",
+  "case_id": "C4",
+  "rep": 0,
+  "tone": 68
+ },
+ {
+  "arm": "C",
+  "case_id": "C4",
+  "rep": 1,
+  "tone": 67
+ },
+ {
+  "arm": "C",
+  "case_id": "C4",
+  "rep": 2,
+  "tone": 68
+ },
+ {
+  "arm": "C",
+  "case_id": "C5",
+  "rep": 0,
+  "tone": 42
+ },
+ {
+  "arm": "C",
+  "case_id": "C5",
+  "rep": 1,
+  "tone": 70
+ },
+ {
+  "arm": "C",
+  "case_id": "C5",
+  "rep": 2,
+  "tone": 71
+ },
+ {
+  "arm": "C",
+  "case_id": "C6",
+  "rep": 0,
+  "tone": 65
+ },
+ {
+  "arm": "C",
+  "case_id": "C6",
+  "rep": 1,
+  "tone": 40
+ },
+ {
+  "arm": "C",
+  "case_id": "C6",
+  "rep": 2,
+  "tone": 78
+ }
+]
