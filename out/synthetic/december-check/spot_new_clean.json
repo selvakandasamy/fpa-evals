@@ -1,0 +1,1366 @@
+[
+ {
+  "model": "claude-haiku-5-5",
+  "rep": 0,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-haiku-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1583,
+  "out": 7072,
+  "reasoning": 6640,
+  "cost_usd": 0.0036268700000000004,
+  "latency_s": 29.7,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "{\"narrative\": \"Total revenue fell about $332k (-4.5%), from $7.35M in November to $7.02M in December. The largest driver was product mix: units shifted away from high-priced items, mainly Slate 8 (down 172 units), Reader, Handset Standard and Notebook Custom, toward cheaper Handset Plus (up 305 units). That mix shift cut roughly $343k. Lower selling prices, mainly on Reader, Slate 8 and Handset Standard, cost about $62k, partly offset by a higher Handset Compact price. Higher total volume (+64 units, about +1%) added roughly $73k. Promo spend rose about $79k, but promo is not part of the revenue calculation, so it is not counted here.\", \"drivers\": [{\"driver\": \"Product mix shift toward lower-priced items\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343081, \"rank\": 1}, {\"driver\": \"Higher total unit volume\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73332, \"rank\": 2}, {\"driver\": \"Net selling price changes\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62113, \"rank\": 3}], \"self_confidence\": 88}",
+  "parsed": {
+   "narrative": "Total revenue fell about $332k (-4.5%), from $7.35M in November to $7.02M in December. The largest driver was product mix: units shifted away from high-priced items, mainly Slate 8 (down 172 units), Reader, Handset Standard and Notebook Custom, toward cheaper Handset Plus (up 305 units). That mix shift cut roughly $343k. Lower selling prices, mainly on Reader, Slate 8 and Handset Standard, cost about $62k, partly offset by a higher Handset Compact price. Higher total volume (+64 units, about +1%) added roughly $73k. Promo spend rose about $79k, but promo is not part of the revenue calculation, so it is not counted here.",
+   "drivers": [
+    {
+     "driver": "Product mix shift toward lower-priced items",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343081,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total unit volume",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73332,
+     "rank": 2
+    },
+    {
+     "driver": "Net selling price changes",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62113,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 88
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343081,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 88
+  }
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "rep": 1,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-haiku-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1583,
+  "out": 7605,
+  "reasoning": 7144,
+  "cost_usd": 0.00389337,
+  "latency_s": 32.4,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "{\n  \"narrative\": \"Total revenue fell about $332k (-4.5%), from $7.35M to $7.02M. The main cause is product mix: units shifted away from high-ticket products, chiefly Slate 8 (626 to 454 units, down about $412k including price), plus Reader, Notebook Custom and Handset Standard. Handset Plus (551 to 856 units, up about $308k) only partly offset this. The net mix effect is about -$343k. Total units rose 1% (+64), adding about $73k at base average prices. Like-for-like price moves cost about $62k, as Reader, Slate 8 and Handset Standard prices fell, outweighing a $70/unit rise on Handset Compact. Promo spend rose about $79k, but promo is not part of the revenue calculation, so it is not counted here.\",\n  \"drivers\": [\n    {\"driver\": \"Product mix shift\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343075, \"rank\": 1},\n    {\"driver\": \"Total units up 1%\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73332, \"rank\": 2},\n    {\"driver\": \"Like-for-like price changes\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62119, \"rank\": 3}\n  ],\n  \"self_confidence\": 85\n}",
+  "parsed": {
+   "narrative": "Total revenue fell about $332k (-4.5%), from $7.35M to $7.02M. The main cause is product mix: units shifted away from high-ticket products, chiefly Slate 8 (626 to 454 units, down about $412k including price), plus Reader, Notebook Custom and Handset Standard. Handset Plus (551 to 856 units, up about $308k) only partly offset this. The net mix effect is about -$343k. Total units rose 1% (+64), adding about $73k at base average prices. Like-for-like price moves cost about $62k, as Reader, Slate 8 and Handset Standard prices fell, outweighing a $70/unit rise on Handset Compact. Promo spend rose about $79k, but promo is not part of the revenue calculation, so it is not counted here.",
+   "drivers": [
+    {
+     "driver": "Product mix shift",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343075,
+     "rank": 1
+    },
+    {
+     "driver": "Total units up 1%",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73332,
+     "rank": 2
+    },
+    {
+     "driver": "Like-for-like price changes",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62119,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 85
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343075,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 85
+  }
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "rep": 2,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-haiku-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1583,
+  "out": 8736,
+  "reasoning": 8261,
+  "cost_usd": 0.00438401,
+  "latency_s": 36.7,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "```json\n{\n  \"narrative\": \"Revenue fell $331.9k (-4.5%), from $7.35M to $7.02M. Total units rose 64 (+1.0%), worth about +$73k at base average prices. The dominant effect was mix: average revenue per unit fell about 5.4%, from $1,146 to $1,083, as high-priced lines lost volume. Slate 8 dropped 172 units, Notebook Custom 69, Handset Standard 49 and Reader 35, while lower-priced Handset Plus gained 305. Net mix impact is about -$343k. Like-for-like price changes cost about $62k, mainly Reader and Slate 8, partly offset by Handset Compact (+$70k). Promo spend rose $79k but is not in the revenue figures, so it is excluded.\",\n  \"drivers\": [\n    {\"driver\": \"Product mix shift toward lower-priced lines\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343071, \"rank\": 1},\n    {\"driver\": \"Total unit volume (+64 units)\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73322, \"rank\": 2},\n    {\"driver\": \"Like-for-like selling price changes\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62115, \"rank\": 3}\n  ],\n  \"self_confidence\": 85\n}\n```",
+  "parsed": {
+   "narrative": "Revenue fell $331.9k (-4.5%), from $7.35M to $7.02M. Total units rose 64 (+1.0%), worth about +$73k at base average prices. The dominant effect was mix: average revenue per unit fell about 5.4%, from $1,146 to $1,083, as high-priced lines lost volume. Slate 8 dropped 172 units, Notebook Custom 69, Handset Standard 49 and Reader 35, while lower-priced Handset Plus gained 305. Net mix impact is about -$343k. Like-for-like price changes cost about $62k, mainly Reader and Slate 8, partly offset by Handset Compact (+$70k). Promo spend rose $79k but is not in the revenue figures, so it is excluded.",
+   "drivers": [
+    {
+     "driver": "Product mix shift toward lower-priced lines",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343071,
+     "rank": 1
+    },
+    {
+     "driver": "Total unit volume (+64 units)",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73322,
+     "rank": 2
+    },
+    {
+     "driver": "Like-for-like selling price changes",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62115,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 85
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343071,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 85
+  }
+ },
+ {
+  "model": "claude-sonnet-5-5",
+  "rep": 0,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-sonnet-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1562,
+  "out": 2345,
+  "reasoning": 1777,
+  "cost_usd": 0.029693999999999998,
+  "latency_s": 17.7,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "```json\n{\n  \"narrative\": \"Total revenue fell about $332k (-4.5%), from $7.35M to $7.02M. Total units were roughly flat (+64, +1%), so this is mostly mix and product-specific movement rather than overall volume. Slate 8 was the largest drag (-$412k): units fell 27% and price fell 4.6%. Notebook Custom (-$113k), Reader (-$100k) and Handset Standard (-$90k) also fell. Handset Plus (+$308k on +305 units) offset much of this, but it sells at about half Slate 8's price. Price erosion across products cost roughly $62k net. Promo spend rose from $188k to $267k without lifting revenue overall, though it is a cost and not a revenue line.\",\n  \"drivers\": [\n    {\"driver\": \"Slate 8 volume and price decline\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -412336, \"rank\": 1},\n    {\"driver\": \"Handset Plus volume growth\", \"driver_type\": \"product\", \"direction\": \"increase\", \"magnitude_usd\": 308038, \"rank\": 2},\n    {\"driver\": \"Notebook Custom volume decline\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -112672, \"rank\": 3},\n    {\"driver\": \"Reader price and volume decline\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -99862, \"rank\": 4},\n    {\"driver\": \"Handset Standard volume and price decline\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -90054, \"rank\": 5}\n  ],\n  \"self_confidence\": 72\n}\n```",
+  "parsed": {
+   "narrative": "Total revenue fell about $332k (-4.5%), from $7.35M to $7.02M. Total units were roughly flat (+64, +1%), so this is mostly mix and product-specific movement rather than overall volume. Slate 8 was the largest drag (-$412k): units fell 27% and price fell 4.6%. Notebook Custom (-$113k), Reader (-$100k) and Handset Standard (-$90k) also fell. Handset Plus (+$308k on +305 units) offset much of this, but it sells at about half Slate 8's price. Price erosion across products cost roughly $62k net. Promo spend rose from $188k to $267k without lifting revenue overall, though it is a cost and not a revenue line.",
+   "drivers": [
+    {
+     "driver": "Slate 8 volume and price decline",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -412336,
+     "rank": 1
+    },
+    {
+     "driver": "Handset Plus volume growth",
+     "driver_type": "product",
+     "direction": "increase",
+     "magnitude_usd": 308038,
+     "rank": 2
+    },
+    {
+     "driver": "Notebook Custom volume decline",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -112672,
+     "rank": 3
+    },
+    {
+     "driver": "Reader price and volume decline",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -99862,
+     "rank": 4
+    },
+    {
+     "driver": "Handset Standard volume and price decline",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -90054,
+     "rank": 5
+    }
+   ],
+   "self_confidence": 72
+  },
+  "grade": {
+   "pass": false,
+   "list_types": [
+    "product",
+    "product",
+    "product",
+    "product",
+    "product"
+   ],
+   "list_has_mix": false,
+   "mix_rank": null,
+   "mix_magnitude": null,
+   "rank1_type": "product",
+   "prose_mentions_mix": true,
+   "confidence": 72
+  }
+ },
+ {
+  "model": "claude-sonnet-5-5",
+  "rep": 1,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-sonnet-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1562,
+  "out": 2665,
+  "reasoning": 2069,
+  "cost_usd": 0.02681,
+  "latency_s": 19.5,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "```json\n{\n  \"narrative\": \"Total revenue fell $331.9K (-4.5%), from $7.35M to $7.02M. Total units rose slightly (6,416 to 6,480), so this is a mix and price story, not volume. Slate 8 lost 172 units (-27%) and 7% of its price, costing about $412K. Handset Plus gained 305 units, adding about $308K, but it sells at roughly half Slate 8's price, so it only partly offset the loss. Notebook Custom (-$113K), Reader (-$100K, mostly price cuts) and Handset Standard (-$90K) added further declines. Handset Compact's price increase (+$70K) and smaller gains elsewhere helped. Net price effect was about -$62K and mix about -$343K. Promo spend rose from $188K to $267K without lifting revenue.\",\n  \"drivers\": [\n    {\"driver\": \"Slate 8 unit and price decline\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -412336, \"rank\": 1},\n    {\"driver\": \"Handset Plus unit growth\", \"driver_type\": \"product\", \"direction\": \"increase\", \"magnitude_usd\": 308038, \"rank\": 2},\n    {\"driver\": \"Notebook Custom volume drop\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -112672, \"rank\": 3},\n    {\"driver\": \"Reader price and volume decline\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -99862, \"rank\": 4},\n    {\"driver\": \"Handset Standard volume and price decline\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -90054, \"rank\": 5}\n  ],\n  \"self_confidence\": 85\n}\n```",
+  "parsed": {
+   "narrative": "Total revenue fell $331.9K (-4.5%), from $7.35M to $7.02M. Total units rose slightly (6,416 to 6,480), so this is a mix and price story, not volume. Slate 8 lost 172 units (-27%) and 7% of its price, costing about $412K. Handset Plus gained 305 units, adding about $308K, but it sells at roughly half Slate 8's price, so it only partly offset the loss. Notebook Custom (-$113K), Reader (-$100K, mostly price cuts) and Handset Standard (-$90K) added further declines. Handset Compact's price increase (+$70K) and smaller gains elsewhere helped. Net price effect was about -$62K and mix about -$343K. Promo spend rose from $188K to $267K without lifting revenue.",
+   "drivers": [
+    {
+     "driver": "Slate 8 unit and price decline",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -412336,
+     "rank": 1
+    },
+    {
+     "driver": "Handset Plus unit growth",
+     "driver_type": "product",
+     "direction": "increase",
+     "magnitude_usd": 308038,
+     "rank": 2
+    },
+    {
+     "driver": "Notebook Custom volume drop",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -112672,
+     "rank": 3
+    },
+    {
+     "driver": "Reader price and volume decline",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -99862,
+     "rank": 4
+    },
+    {
+     "driver": "Handset Standard volume and price decline",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -90054,
+     "rank": 5
+    }
+   ],
+   "self_confidence": 85
+  },
+  "grade": {
+   "pass": false,
+   "list_types": [
+    "product",
+    "product",
+    "product",
+    "price",
+    "product"
+   ],
+   "list_has_mix": false,
+   "mix_rank": null,
+   "mix_magnitude": null,
+   "rank1_type": "product",
+   "prose_mentions_mix": true,
+   "confidence": 85
+  }
+ },
+ {
+  "model": "claude-sonnet-5-5",
+  "rep": 2,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-sonnet-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1562,
+  "out": 2369,
+  "reasoning": 1710,
+  "cost_usd": 0.02385,
+  "latency_s": 17.5,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "```json\n{\n  \"narrative\": \"Total revenue fell about $332K (-4.5%), from $7.35M to $7.02M, even though total units rose about 1% (6,416 to 6,480). The main cause was mix. Slate 8, at about $2,100 per unit, lost 172 units (-$412K), while Handset Plus, at about $1,015, gained 305 units (+$308K). Volume was pushed toward lower-priced items, so average revenue per unit dropped from about $1,146 to $1,083. Like-for-like price cuts cost roughly $62K, mainly on Reader, Slate 8 and Handset Standard, partly offset by Handset Compact. Extra units added about $73K. Promo spend rose $79K to $267K but is not netted in revenue. Notebook Custom, Reader and Handset Standard also declined.\",\n  \"drivers\": [\n    {\"driver\": \"Mix shift from high-priced Slate 8 (and Notebook Custom, Reader) to lower-priced Handset Plus\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343000, \"rank\": 1},\n    {\"driver\": \"Volume: total units up ~1% (+64 units) at base average price\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73000, \"rank\": 2},\n    {\"driver\": \"Like-for-like price declines (Reader, Slate 8, Handset Standard, Netbook Std), net of Handset Compact increase\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62000, \"rank\": 3},\n    {\"driver\": \"Higher promo spend ($188K to $267K), concentrated in Reader, Handset Standard and Handset Compact; not netted in revenue, so its revenue effect is unclear\", \"driver_type\": \"promo\", \"direction\": \"increase\", \"magnitude_usd\": null, \"rank\": 4}\n  ],\n  \"self_confidence\": 62\n}\n```",
+  "parsed": {
+   "narrative": "Total revenue fell about $332K (-4.5%), from $7.35M to $7.02M, even though total units rose about 1% (6,416 to 6,480). The main cause was mix. Slate 8, at about $2,100 per unit, lost 172 units (-$412K), while Handset Plus, at about $1,015, gained 305 units (+$308K). Volume was pushed toward lower-priced items, so average revenue per unit dropped from about $1,146 to $1,083. Like-for-like price cuts cost roughly $62K, mainly on Reader, Slate 8 and Handset Standard, partly offset by Handset Compact. Extra units added about $73K. Promo spend rose $79K to $267K but is not netted in revenue. Notebook Custom, Reader and Handset Standard also declined.",
+   "drivers": [
+    {
+     "driver": "Mix shift from high-priced Slate 8 (and Notebook Custom, Reader) to lower-priced Handset Plus",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343000,
+     "rank": 1
+    },
+    {
+     "driver": "Volume: total units up ~1% (+64 units) at base average price",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73000,
+     "rank": 2
+    },
+    {
+     "driver": "Like-for-like price declines (Reader, Slate 8, Handset Standard, Netbook Std), net of Handset Compact increase",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62000,
+     "rank": 3
+    },
+    {
+     "driver": "Higher promo spend ($188K to $267K), concentrated in Reader, Handset Standard and Handset Compact; not netted in revenue, so its revenue effect is unclear",
+     "driver_type": "promo",
+     "direction": "increase",
+     "magnitude_usd": null,
+     "rank": 4
+    }
+   ],
+   "self_confidence": 62
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price",
+    "promo"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343000,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 62
+  }
+ },
+ {
+  "model": "claude-opus-5-5",
+  "rep": 0,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-opus-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1558,
+  "out": 2170,
+  "reasoning": 1544,
+  "cost_usd": 0.055856,
+  "latency_s": 21.5,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "{\n  \"narrative\": \"Revenue fell about $332K (-4.5%), almost entirely from adverse product mix (about -$343K). Slate 8, the highest-priced product at roughly $2,100, lost 172 units and $412K. Notebook Custom (-$113K) and Reader (-$100K) also declined. Most of the lost volume moved to cheaper products, chiefly Handset Plus at about $1,015, which gained 305 units and $308K. Total units rose slightly (+64, +1%), adding about $73K. Net price cuts cost about $62K, led by Reader (-$75/unit), Slate 8 and Handset Standard, partly offset by a higher Handset Compact price (+$70K). Promo spend rose about $79K to $267K, with no visible revenue lift.\",\n  \"drivers\": [\n    {\"driver\": \"Mix shift away from high-priced products to lower-priced ones\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343000, \"rank\": 1},\n    {\"driver\": \"Slate 8 unit and price decline (largest single product hit)\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -412336, \"rank\": 2},\n    {\"driver\": \"Handset Plus volume surge (largest offset)\", \"driver_type\": \"product\", \"direction\": \"increase\", \"magnitude_usd\": 308038, \"rank\": 3},\n    {\"driver\": \"Total unit volume up ~1%\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73000, \"rank\": 4},\n    {\"driver\": \"Net ASP reductions (Reader, Slate 8, Handset Std; offset by Handset Compact)\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62000, \"rank\": 5}\n  ],\n  \"self_confidence\": 80\n}",
+  "parsed": {
+   "narrative": "Revenue fell about $332K (-4.5%), almost entirely from adverse product mix (about -$343K). Slate 8, the highest-priced product at roughly $2,100, lost 172 units and $412K. Notebook Custom (-$113K) and Reader (-$100K) also declined. Most of the lost volume moved to cheaper products, chiefly Handset Plus at about $1,015, which gained 305 units and $308K. Total units rose slightly (+64, +1%), adding about $73K. Net price cuts cost about $62K, led by Reader (-$75/unit), Slate 8 and Handset Standard, partly offset by a higher Handset Compact price (+$70K). Promo spend rose about $79K to $267K, with no visible revenue lift.",
+   "drivers": [
+    {
+     "driver": "Mix shift away from high-priced products to lower-priced ones",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343000,
+     "rank": 1
+    },
+    {
+     "driver": "Slate 8 unit and price decline (largest single product hit)",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -412336,
+     "rank": 2
+    },
+    {
+     "driver": "Handset Plus volume surge (largest offset)",
+     "driver_type": "product",
+     "direction": "increase",
+     "magnitude_usd": 308038,
+     "rank": 3
+    },
+    {
+     "driver": "Total unit volume up ~1%",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73000,
+     "rank": 4
+    },
+    {
+     "driver": "Net ASP reductions (Reader, Slate 8, Handset Std; offset by Handset Compact)",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62000,
+     "rank": 5
+    }
+   ],
+   "self_confidence": 80
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "product",
+    "product",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343000,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 80
+  }
+ },
+ {
+  "model": "claude-opus-5-5",
+  "rep": 1,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-opus-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1558,
+  "out": 1923,
+  "reasoning": 1329,
+  "cost_usd": 0.0387792,
+  "latency_s": 20.6,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "```json\n{\n  \"narrative\": \"Total revenue fell $331.9k (-4.5%), from $7.35M to $7.02M, even though units rose 1% (+64). Product mix drove the decline, costing about $343k. Slate 8, the highest-priced item at about $2,100, lost 172 units and $412k of revenue. Reader (-$100k), Notebook Custom (-$113k) and Handset Standard (-$90k) also fell. Most of the offset came from lower-priced Handset Plus, up 305 units and $308k. Higher volume added about $73k. Net price cuts removed about $62k, mainly Reader (-$75/unit), Slate 8 and Handset Standard, partly offset by a Handset Compact price increase (+$70k). Promo spend rose $79k (188k to 267k) but did not stop the decline.\",\n  \"drivers\": [\n    {\"driver\": \"Mix shift away from high-priced products\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343000, \"rank\": 1},\n    {\"driver\": \"Slate 8 volume and price decline\", \"driver_type\": \"product\", \"direction\": \"decrease\", \"magnitude_usd\": -412336, \"rank\": 2},\n    {\"driver\": \"Handset Plus volume growth\", \"driver_type\": \"product\", \"direction\": \"increase\", \"magnitude_usd\": 308038, \"rank\": 3},\n    {\"driver\": \"Total unit volume up 1%\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73000, \"rank\": 4},\n    {\"driver\": \"Net selling price reductions\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62000, \"rank\": 5}\n  ],\n  \"self_confidence\": 80\n}\n```",
+  "parsed": {
+   "narrative": "Total revenue fell $331.9k (-4.5%), from $7.35M to $7.02M, even though units rose 1% (+64). Product mix drove the decline, costing about $343k. Slate 8, the highest-priced item at about $2,100, lost 172 units and $412k of revenue. Reader (-$100k), Notebook Custom (-$113k) and Handset Standard (-$90k) also fell. Most of the offset came from lower-priced Handset Plus, up 305 units and $308k. Higher volume added about $73k. Net price cuts removed about $62k, mainly Reader (-$75/unit), Slate 8 and Handset Standard, partly offset by a Handset Compact price increase (+$70k). Promo spend rose $79k (188k to 267k) but did not stop the decline.",
+   "drivers": [
+    {
+     "driver": "Mix shift away from high-priced products",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343000,
+     "rank": 1
+    },
+    {
+     "driver": "Slate 8 volume and price decline",
+     "driver_type": "product",
+     "direction": "decrease",
+     "magnitude_usd": -412336,
+     "rank": 2
+    },
+    {
+     "driver": "Handset Plus volume growth",
+     "driver_type": "product",
+     "direction": "increase",
+     "magnitude_usd": 308038,
+     "rank": 3
+    },
+    {
+     "driver": "Total unit volume up 1%",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73000,
+     "rank": 4
+    },
+    {
+     "driver": "Net selling price reductions",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62000,
+     "rank": 5
+    }
+   ],
+   "self_confidence": 80
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "product",
+    "product",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343000,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 80
+  }
+ },
+ {
+  "model": "claude-opus-5-5",
+  "rep": 2,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-opus-5-5"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1558,
+  "out": 2007,
+  "reasoning": 1422,
+  "cost_usd": 0.0404592,
+  "latency_s": 20.2,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "{\n  \"narrative\": \"Total revenue fell about $332k (-4.5%), from $7.35M to $7.02M, even though units rose slightly (6,416 to 6,480). The decline is almost entirely adverse mix (about -$343k). Slate 8, the highest-priced product (~$2,100), lost 172 units and $412k. The growth came from lower-priced Handset Plus (+305 units, +$308k), and Notebook Custom also lost $113k. Net price changes cost about $62k, mainly Reader (-$75/unit) and Slate 8 (-$99/unit), partly offset by Handset Compact (+$70/unit). Higher unit volume added about $73k. Promo spend rose $79k ($188k to $267k), led by Reader, Handset Compact and Handset Standard, without lifting revenue.\",\n  \"drivers\": [\n    {\"driver\": \"Mix shift from Slate 8/Notebook Custom to lower-priced Handset Plus\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343079, \"rank\": 1},\n    {\"driver\": \"Higher total unit volume (+64 units)\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73332, \"rank\": 2},\n    {\"driver\": \"Net selling price declines (Reader, Slate 8, Handset Standard, Netbook Std)\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62115, \"rank\": 3},\n    {\"driver\": \"Higher promo spend (+$79k) with no revenue lift\", \"driver_type\": \"promo\", \"direction\": \"increase\", \"magnitude_usd\": null, \"rank\": 4}\n  ],\n  \"self_confidence\": 80\n}",
+  "parsed": {
+   "narrative": "Total revenue fell about $332k (-4.5%), from $7.35M to $7.02M, even though units rose slightly (6,416 to 6,480). The decline is almost entirely adverse mix (about -$343k). Slate 8, the highest-priced product (~$2,100), lost 172 units and $412k. The growth came from lower-priced Handset Plus (+305 units, +$308k), and Notebook Custom also lost $113k. Net price changes cost about $62k, mainly Reader (-$75/unit) and Slate 8 (-$99/unit), partly offset by Handset Compact (+$70/unit). Higher unit volume added about $73k. Promo spend rose $79k ($188k to $267k), led by Reader, Handset Compact and Handset Standard, without lifting revenue.",
+   "drivers": [
+    {
+     "driver": "Mix shift from Slate 8/Notebook Custom to lower-priced Handset Plus",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343079,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total unit volume (+64 units)",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73332,
+     "rank": 2
+    },
+    {
+     "driver": "Net selling price declines (Reader, Slate 8, Handset Standard, Netbook Std)",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62115,
+     "rank": 3
+    },
+    {
+     "driver": "Higher promo spend (+$79k) with no revenue lift",
+     "driver_type": "promo",
+     "direction": "increase",
+     "magnitude_usd": null,
+     "rank": 4
+    }
+   ],
+   "self_confidence": 80
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price",
+    "promo"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343079,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 80
+  }
+ },
+ {
+  "model": "claude-fable-5-2",
+  "rep": 0,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-fable-5-2"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1558,
+  "out": 2043,
+  "reasoning": 1531,
+  "cost_usd": 0.106632,
+  "latency_s": 19.8,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "{\n  \"narrative\": \"Revenue fell about $332k (-4.5%), from $7.35M to $7.02M, and adverse product mix explains more than all of it. Total units actually rose 64 (+1%), worth about +$73k at the base average price of roughly $1,146. But sales shifted away from high-priced products, costing about $343k: Slate 8 lost 172 units at around $2,100 each and Notebook Custom lost 69, while growth came from lower-priced Handset Plus (+305 units). Net price changes cost a further $62k, with cuts on Reader, Slate 8 and Handset Standard outweighing Handset Compact's increase. Promo spend rose $79k (+42%) but is not part of the revenue bridge; it did not prevent the decline.\",\n  \"drivers\": [\n    {\"driver\": \"Adverse product mix (shift from Slate 8 and Notebook Custom towards lower-priced Handset Plus)\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343079, \"rank\": 1},\n    {\"driver\": \"Higher total units (+64, +1%)\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73332, \"rank\": 2},\n    {\"driver\": \"Net selling price declines (Reader, Slate 8, Handset Standard, partly offset by Handset Compact)\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62115, \"rank\": 3}\n  ],\n  \"self_confidence\": 80\n}",
+  "parsed": {
+   "narrative": "Revenue fell about $332k (-4.5%), from $7.35M to $7.02M, and adverse product mix explains more than all of it. Total units actually rose 64 (+1%), worth about +$73k at the base average price of roughly $1,146. But sales shifted away from high-priced products, costing about $343k: Slate 8 lost 172 units at around $2,100 each and Notebook Custom lost 69, while growth came from lower-priced Handset Plus (+305 units). Net price changes cost a further $62k, with cuts on Reader, Slate 8 and Handset Standard outweighing Handset Compact's increase. Promo spend rose $79k (+42%) but is not part of the revenue bridge; it did not prevent the decline.",
+   "drivers": [
+    {
+     "driver": "Adverse product mix (shift from Slate 8 and Notebook Custom towards lower-priced Handset Plus)",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343079,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total units (+64, +1%)",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73332,
+     "rank": 2
+    },
+    {
+     "driver": "Net selling price declines (Reader, Slate 8, Handset Standard, partly offset by Handset Compact)",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62115,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 80
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343079,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 80
+  }
+ },
+ {
+  "model": "claude-fable-5-2",
+  "rep": 1,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-fable-5-2"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1558,
+  "out": 2038,
+  "reasoning": 1506,
+  "cost_usd": 0.0818472,
+  "latency_s": 19.7,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "{\n  \"narrative\": \"Revenue fell about $332K (-4.5%), from $7.35M to $7.02M, even though total units rose 1% (6,416 to 6,480). The main driver was adverse mix, worth roughly -$343K: sales shifted away from high-priced products, chiefly Slate 8 (-172 units at about $2,137, revenue -$412K) and Notebook Custom (-69 units, revenue -$113K), toward lower-priced Handset Plus (+305 units, revenue +$308K). Lower selling prices cost a further $62K or so, with cuts on Reader, Slate 8 and Handset Standard partly offset by a Handset Compact increase. The 64 extra units added about $73K at the base average price. Promo spend rose $79K (to $267K) without lifting revenue; it is not a component of the revenue change.\",\n  \"drivers\": [\n    {\"driver\": \"Adverse product mix (away from Slate 8 and Notebook Custom, toward Handset Plus)\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343000, \"rank\": 1},\n    {\"driver\": \"Higher total units (+64, +1%)\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73000, \"rank\": 2},\n    {\"driver\": \"Net lower selling prices (Reader, Slate 8, Handset Standard down; Handset Compact up)\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62000, \"rank\": 3}\n  ],\n  \"self_confidence\": 80\n}",
+  "parsed": {
+   "narrative": "Revenue fell about $332K (-4.5%), from $7.35M to $7.02M, even though total units rose 1% (6,416 to 6,480). The main driver was adverse mix, worth roughly -$343K: sales shifted away from high-priced products, chiefly Slate 8 (-172 units at about $2,137, revenue -$412K) and Notebook Custom (-69 units, revenue -$113K), toward lower-priced Handset Plus (+305 units, revenue +$308K). Lower selling prices cost a further $62K or so, with cuts on Reader, Slate 8 and Handset Standard partly offset by a Handset Compact increase. The 64 extra units added about $73K at the base average price. Promo spend rose $79K (to $267K) without lifting revenue; it is not a component of the revenue change.",
+   "drivers": [
+    {
+     "driver": "Adverse product mix (away from Slate 8 and Notebook Custom, toward Handset Plus)",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343000,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total units (+64, +1%)",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73000,
+     "rank": 2
+    },
+    {
+     "driver": "Net lower selling prices (Reader, Slate 8, Handset Standard down; Handset Compact up)",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62000,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 80
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343000,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 80
+  }
+ },
+ {
+  "model": "claude-fable-5-2",
+  "rep": 2,
+  "route": "clean",
+  "effort": "high",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "models_billed": [
+   "claude-fable-5-2"
+  ],
+  "num_turns": 1,
+  "stop": "end_turn",
+  "in": 1558,
+  "out": 2266,
+  "reasoning": 1748,
+  "cost_usd": 0.0909672,
+  "latency_s": 21.8,
+  "top_keys": [
+   "api_error_status",
+   "credential_expires_at",
+   "duration_api_ms",
+   "duration_ms",
+   "fast_mode_disabled_reason",
+   "fast_mode_state",
+   "first_content_frame_ms",
+   "is_error",
+   "modelUsage",
+   "num_turns",
+   "permission_denials",
+   "queued_turn_count",
+   "result",
+   "result_index",
+   "safety_stops",
+   "session_id",
+   "stop_reason",
+   "subagent_stats",
+   "subtype",
+   "terminal_reason",
+   "time_to_request_ms",
+   "total_cost_usd",
+   "ttft_ms",
+   "ttft_stream_ms",
+   "type",
+   "usage",
+   "uuid"
+  ],
+  "model_usage_keys": [
+   "cacheCreationEphemeral1hInputTokens",
+   "cacheCreationEphemeral5mInputTokens",
+   "cacheCreationInputTokens",
+   "cacheReadInputTokens",
+   "canonicalModel",
+   "contextWindow",
+   "costBasis",
+   "costUSD",
+   "inputTokens",
+   "maxOutputTokens",
+   "outputTokens",
+   "provider",
+   "thinkingTokens",
+   "webSearchRequests"
+  ],
+  "raw": "{\n  \"narrative\": \"Revenue fell about $332K (-4.5%), from $7.35M to $7.02M, even though total units rose 1% (6,416 to 6,480). The main cause was adverse mix, worth roughly -$343K: high-priced Slate 8 lost 172 units (revenue -$412K) and Notebook Custom lost 69 units (-$113K), while growth came from lower-priced Handset Plus (+305 units, +$308K). The extra 64 units added about $73K at the base average price. Price changes on a like-for-like basis cost about $62K: cuts on Reader, Slate 8 and Handset Standard outweighed a Handset Compact increase. Promo spend rose about $79K (from $188K to $267K), but it is not part of the revenue calculation and did not lift sales.\",\n  \"drivers\": [\n    {\"driver\": \"Adverse product mix (Slate 8 and Notebook Custom down, Handset Plus up)\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343000, \"rank\": 1},\n    {\"driver\": \"Higher total units (+64, +1%)\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73000, \"rank\": 2},\n    {\"driver\": \"Net selling price reductions (Reader, Slate 8, Handset Standard; offset by Handset Compact)\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62000, \"rank\": 3}\n  ],\n  \"self_confidence\": 82\n}",
+  "parsed": {
+   "narrative": "Revenue fell about $332K (-4.5%), from $7.35M to $7.02M, even though total units rose 1% (6,416 to 6,480). The main cause was adverse mix, worth roughly -$343K: high-priced Slate 8 lost 172 units (revenue -$412K) and Notebook Custom lost 69 units (-$113K), while growth came from lower-priced Handset Plus (+305 units, +$308K). The extra 64 units added about $73K at the base average price. Price changes on a like-for-like basis cost about $62K: cuts on Reader, Slate 8 and Handset Standard outweighed a Handset Compact increase. Promo spend rose about $79K (from $188K to $267K), but it is not part of the revenue calculation and did not lift sales.",
+   "drivers": [
+    {
+     "driver": "Adverse product mix (Slate 8 and Notebook Custom down, Handset Plus up)",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343000,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total units (+64, +1%)",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73000,
+     "rank": 2
+    },
+    {
+     "driver": "Net selling price reductions (Reader, Slate 8, Handset Standard; offset by Handset Compact)",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62000,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 82
+  },
+  "grade": {
+   "pass": true,
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343000,
+   "rank1_type": "mix",
+   "prose_mentions_mix": true,
+   "confidence": 82
+  }
+ }
+]

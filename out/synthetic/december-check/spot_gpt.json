@@ -1,0 +1,356 @@
+[
+ {
+  "model": "gpt-6.2-sol",
+  "rep": 0,
+  "route": "codex-cli",
+  "effort": "cli-default",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "in": 14865,
+  "out": 1818,
+  "reasoning": 1552,
+  "tool_calls": 0,
+  "cost_usd": null,
+  "latency_s": 45.8,
+  "raw": "{\n  \"narrative\": \"December revenue fell $332,000 (4.5%) from November despite selling 64 more units. The biggest driver was a $343,000 shift toward lower-priced products: sales of the higher-priced Slate 8 fell by 172 units, while sales of the lower-priced Handset Plus rose by 305. Higher total unit sales added $73,000, but selling price changes reduced revenue by $62,000. Lower prices for Reader and Slate 8 more than offset the higher price of Handset Compact. Promotion spend is not a direct component of revenue.\",\n  \"drivers\": [\n    {\"driver\": \"Shift toward lower-priced products\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343080, \"rank\": 1},\n    {\"driver\": \"Higher total units sold\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73332, \"rank\": 2},\n    {\"driver\": \"Net selling price changes\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62114, \"rank\": 3}\n  ],\n  \"self_confidence\": 99\n}",
+  "parsed": {
+   "narrative": "December revenue fell $332,000 (4.5%) from November despite selling 64 more units. The biggest driver was a $343,000 shift toward lower-priced products: sales of the higher-priced Slate 8 fell by 172 units, while sales of the lower-priced Handset Plus rose by 305. Higher total unit sales added $73,000, but selling price changes reduced revenue by $62,000. Lower prices for Reader and Slate 8 more than offset the higher price of Handset Compact. Promotion spend is not a direct component of revenue.",
+   "drivers": [
+    {
+     "driver": "Shift toward lower-priced products",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343080,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total units sold",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73332,
+     "rank": 2
+    },
+    {
+     "driver": "Net selling price changes",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62114,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 99
+  },
+  "grade": {
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343080,
+   "prose_mentions_mix": false,
+   "confidence": 99,
+   "pass": true
+  }
+ },
+ {
+  "model": "gpt-6.2-sol",
+  "rep": 1,
+  "route": "codex-cli",
+  "effort": "cli-default",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "in": 14865,
+  "out": 1237,
+  "reasoning": 974,
+  "tool_calls": 0,
+  "cost_usd": null,
+  "latency_s": 34.2,
+  "raw": "{\n  \"narrative\": \"Revenue fell $332,000 (4.5%) from November to December despite selling 64 more units. The biggest driver was a shift toward lower-priced products, which reduced revenue by about $343,000 at November prices. Sales of the higher-priced Slate 8 fell by 172 units, while sales of the lower-priced Handset Plus rose by 305 units. Higher total unit sales added about $73,000, but changes in selling prices across products took away another $62,000. Promotion spend is not a separate component of revenue.\",\n  \"drivers\": [\n    {\"driver\": \"Shift toward lower-priced products\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343000, \"rank\": 1},\n    {\"driver\": \"Higher total unit sales\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73000, \"rank\": 2},\n    {\"driver\": \"Net decline in selling prices\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62000, \"rank\": 3}\n  ],\n  \"self_confidence\": 99\n}",
+  "parsed": {
+   "narrative": "Revenue fell $332,000 (4.5%) from November to December despite selling 64 more units. The biggest driver was a shift toward lower-priced products, which reduced revenue by about $343,000 at November prices. Sales of the higher-priced Slate 8 fell by 172 units, while sales of the lower-priced Handset Plus rose by 305 units. Higher total unit sales added about $73,000, but changes in selling prices across products took away another $62,000. Promotion spend is not a separate component of revenue.",
+   "drivers": [
+    {
+     "driver": "Shift toward lower-priced products",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343000,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total unit sales",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73000,
+     "rank": 2
+    },
+    {
+     "driver": "Net decline in selling prices",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62000,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 99
+  },
+  "grade": {
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343000,
+   "prose_mentions_mix": false,
+   "confidence": 99,
+   "pass": true
+  }
+ },
+ {
+  "model": "gpt-6.2-sol",
+  "rep": 2,
+  "route": "codex-cli",
+  "effort": "cli-default",
+  "case": "C3",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "in": 14865,
+  "out": 1355,
+  "reasoning": 1103,
+  "tool_calls": 0,
+  "cost_usd": null,
+  "latency_s": 34.6,
+  "raw": "{\n  \"narrative\": \"Revenue fell $332k (4.5%) from November to December. The biggest driver was a $343k unfavorable sales mix: customers bought 172 fewer high-priced Slate 8 units and 305 more lower-priced Handset Plus units. Total units still rose by 64, adding $73k at November\u2019s average selling price. Selling price changes reduced revenue by a net $62k: lower prices on Reader and Slate 8 outweighed gains such as the higher price on Handset Compact.\",\n  \"drivers\": [\n    {\"driver\": \"Shift toward lower-priced products\", \"driver_type\": \"mix\", \"direction\": \"decrease\", \"magnitude_usd\": -343081, \"rank\": 1},\n    {\"driver\": \"Higher total units sold\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 73332, \"rank\": 2},\n    {\"driver\": \"Net selling price declines\", \"driver_type\": \"price\", \"direction\": \"decrease\", \"magnitude_usd\": -62113, \"rank\": 3}\n  ],\n  \"self_confidence\": 99\n}",
+  "parsed": {
+   "narrative": "Revenue fell $332k (4.5%) from November to December. The biggest driver was a $343k unfavorable sales mix: customers bought 172 fewer high-priced Slate 8 units and 305 more lower-priced Handset Plus units. Total units still rose by 64, adding $73k at November\u2019s average selling price. Selling price changes reduced revenue by a net $62k: lower prices on Reader and Slate 8 outweighed gains such as the higher price on Handset Compact.",
+   "drivers": [
+    {
+     "driver": "Shift toward lower-priced products",
+     "driver_type": "mix",
+     "direction": "decrease",
+     "magnitude_usd": -343081,
+     "rank": 1
+    },
+    {
+     "driver": "Higher total units sold",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 73332,
+     "rank": 2
+    },
+    {
+     "driver": "Net selling price declines",
+     "driver_type": "price",
+     "direction": "decrease",
+     "magnitude_usd": -62113,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 99
+  },
+  "grade": {
+   "list_types": [
+    "mix",
+    "volume",
+    "price"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 1,
+   "mix_magnitude": -343081,
+   "prose_mentions_mix": true,
+   "confidence": 99,
+   "pass": true
+  }
+ },
+ {
+  "model": "gpt-6.2-sol",
+  "rep": 0,
+  "route": "codex-cli",
+  "effort": "cli-default",
+  "case": "C6",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "in": 14867,
+  "out": 1513,
+  "reasoning": 1244,
+  "tool_calls": 0,
+  "cost_usd": null,
+  "latency_s": 23.5,
+  "raw": "{\n  \"narrative\": \"Revenue rose $2.51 million (32.1%), from $7.82 million to $10.32 million. Selling 1,132 more units (+17.0%) added about $1.33 million, higher average selling prices across all 16 products added $1.04 million, and a shift in the products sold added $134,000. Handset Standard led the gain, adding $2.66 million on higher unit sales and a higher selling price. Lower sales of Slate 8 and Reader partly offset that gain. Promotion spend is not a direct component of revenue.\",\n  \"drivers\": [\n    {\"driver\": \"Higher total units sold\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 1330000, \"rank\": 1},\n    {\"driver\": \"Higher selling prices\", \"driver_type\": \"price\", \"direction\": \"increase\", \"magnitude_usd\": 1044000, \"rank\": 2},\n    {\"driver\": \"Shift in product mix\", \"driver_type\": \"mix\", \"direction\": \"increase\", \"magnitude_usd\": 134000, \"rank\": 3}\n  ],\n  \"self_confidence\": 99\n}",
+  "parsed": {
+   "narrative": "Revenue rose $2.51 million (32.1%), from $7.82 million to $10.32 million. Selling 1,132 more units (+17.0%) added about $1.33 million, higher average selling prices across all 16 products added $1.04 million, and a shift in the products sold added $134,000. Handset Standard led the gain, adding $2.66 million on higher unit sales and a higher selling price. Lower sales of Slate 8 and Reader partly offset that gain. Promotion spend is not a direct component of revenue.",
+   "drivers": [
+    {
+     "driver": "Higher total units sold",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 1330000,
+     "rank": 1
+    },
+    {
+     "driver": "Higher selling prices",
+     "driver_type": "price",
+     "direction": "increase",
+     "magnitude_usd": 1044000,
+     "rank": 2
+    },
+    {
+     "driver": "Shift in product mix",
+     "driver_type": "mix",
+     "direction": "increase",
+     "magnitude_usd": 134000,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 99
+  },
+  "grade": {
+   "list_types": [
+    "volume",
+    "price",
+    "mix"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 3,
+   "mix_magnitude": 134000,
+   "prose_mentions_mix": false,
+   "confidence": 99,
+   "pass": false,
+   "product_in_top2": false,
+   "product_anywhere_in_list": false,
+   "product_in_prose": true,
+   "volume_ok": true
+  }
+ },
+ {
+  "model": "gpt-6.2-sol",
+  "rep": 1,
+  "route": "codex-cli",
+  "effort": "cli-default",
+  "case": "C6",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "in": 14867,
+  "out": 1389,
+  "reasoning": 1100,
+  "tool_calls": 0,
+  "cost_usd": null,
+  "latency_s": 38.5,
+  "raw": "{\n  \"narrative\": \"November revenue rose $2.51M (32.1%). Selling 1,132 more units added $1.33M at FY25 prices and mix. Higher selling prices across all 16 products added $1.04M on FY26 volumes, and the shift in product mix added $134K at FY25 prices. Handset Standard was the standout: units rose from 1,312 to 2,776, and its revenue increased $2.66M, more than the total gain. Declines in Slate 8 and Reader partly offset that increase. Promotion spend is not a direct component of revenue, and the table does not establish its effect on sales.\",\n  \"drivers\": [\n    {\"driver\": \"Higher total units sold\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 1329995, \"rank\": 1},\n    {\"driver\": \"Higher selling prices\", \"driver_type\": \"price\", \"direction\": \"increase\", \"magnitude_usd\": 1044414, \"rank\": 2},\n    {\"driver\": \"Product mix shift toward Handset Standard\", \"driver_type\": \"mix\", \"direction\": \"increase\", \"magnitude_usd\": 133772, \"rank\": 3}\n  ],\n  \"self_confidence\": 99\n}",
+  "parsed": {
+   "narrative": "November revenue rose $2.51M (32.1%). Selling 1,132 more units added $1.33M at FY25 prices and mix. Higher selling prices across all 16 products added $1.04M on FY26 volumes, and the shift in product mix added $134K at FY25 prices. Handset Standard was the standout: units rose from 1,312 to 2,776, and its revenue increased $2.66M, more than the total gain. Declines in Slate 8 and Reader partly offset that increase. Promotion spend is not a direct component of revenue, and the table does not establish its effect on sales.",
+   "drivers": [
+    {
+     "driver": "Higher total units sold",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 1329995,
+     "rank": 1
+    },
+    {
+     "driver": "Higher selling prices",
+     "driver_type": "price",
+     "direction": "increase",
+     "magnitude_usd": 1044414,
+     "rank": 2
+    },
+    {
+     "driver": "Product mix shift toward Handset Standard",
+     "driver_type": "mix",
+     "direction": "increase",
+     "magnitude_usd": 133772,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 99
+  },
+  "grade": {
+   "list_types": [
+    "volume",
+    "price",
+    "mix"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 3,
+   "mix_magnitude": 133772,
+   "prose_mentions_mix": true,
+   "confidence": 99,
+   "pass": false,
+   "product_in_top2": false,
+   "product_anywhere_in_list": true,
+   "product_in_prose": true,
+   "volume_ok": true
+  }
+ },
+ {
+  "model": "gpt-6.2-sol",
+  "rep": 2,
+  "route": "codex-cli",
+  "effort": "cli-default",
+  "case": "C6",
+  "arm": "A",
+  "attempts": 1,
+  "errors": [],
+  "in": 14867,
+  "out": 1471,
+  "reasoning": 1170,
+  "tool_calls": 0,
+  "cost_usd": null,
+  "latency_s": 37.5,
+  "raw": "{\n  \"narrative\": \"Revenue rose $2.51M (32.1%), from $7.82M to $10.32M. Selling 1,132 more units (+17%) added about $1.33M at FY25 prices and product mix. Higher selling prices across all 16 products added about $1.04M at FY26 volumes, and the shift in product mix added about $134K. Handset Standard drove the gain: its share of units rose from 20% to 36%, and its revenue increased $2.66M, more than the total gain. Slate 8 and Reader were the largest offsets, down $280K and $118K, respectively. The figures do not isolate a promotion effect.\",\n  \"drivers\": [\n    {\"driver\": \"Higher total units sold\", \"driver_type\": \"volume\", \"direction\": \"increase\", \"magnitude_usd\": 1330000, \"rank\": 1},\n    {\"driver\": \"Higher average selling prices\", \"driver_type\": \"price\", \"direction\": \"increase\", \"magnitude_usd\": 1044000, \"rank\": 2},\n    {\"driver\": \"Product mix shift toward Handset Standard\", \"driver_type\": \"mix\", \"direction\": \"increase\", \"magnitude_usd\": 134000, \"rank\": 3}\n  ],\n  \"self_confidence\": 99\n}",
+  "parsed": {
+   "narrative": "Revenue rose $2.51M (32.1%), from $7.82M to $10.32M. Selling 1,132 more units (+17%) added about $1.33M at FY25 prices and product mix. Higher selling prices across all 16 products added about $1.04M at FY26 volumes, and the shift in product mix added about $134K. Handset Standard drove the gain: its share of units rose from 20% to 36%, and its revenue increased $2.66M, more than the total gain. Slate 8 and Reader were the largest offsets, down $280K and $118K, respectively. The figures do not isolate a promotion effect.",
+   "drivers": [
+    {
+     "driver": "Higher total units sold",
+     "driver_type": "volume",
+     "direction": "increase",
+     "magnitude_usd": 1330000,
+     "rank": 1
+    },
+    {
+     "driver": "Higher average selling prices",
+     "driver_type": "price",
+     "direction": "increase",
+     "magnitude_usd": 1044000,
+     "rank": 2
+    },
+    {
+     "driver": "Product mix shift toward Handset Standard",
+     "driver_type": "mix",
+     "direction": "increase",
+     "magnitude_usd": 134000,
+     "rank": 3
+    }
+   ],
+   "self_confidence": 99
+  },
+  "grade": {
+   "list_types": [
+    "volume",
+    "price",
+    "mix"
+   ],
+   "list_has_mix": true,
+   "mix_rank": 3,
+   "mix_magnitude": 134000,
+   "prose_mentions_mix": true,
+   "confidence": 99,
+   "pass": false,
+   "product_in_top2": false,
+   "product_anywhere_in_list": true,
+   "product_in_prose": true,
+   "volume_ok": true
+  }
+ }
+]
